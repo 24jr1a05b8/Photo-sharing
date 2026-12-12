@@ -6,6 +6,7 @@ dist
 !.env.example
 .DS_Store
 *.tsbuildinfo
+CLAUDE.md
 # Private data: never commit
 phase0/data/
 phase0/.venv/
