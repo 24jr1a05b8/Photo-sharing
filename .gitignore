@@ -7,6 +7,7 @@ dist
 .DS_Store
 *.tsbuildinfo
 CLAUDE.md
+AGENTS.md
 # Private data: never commit
 phase0/data/
 phase0/.venv/
