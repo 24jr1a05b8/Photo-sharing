@@ -1,0 +1,14 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.tsbuildinfo
+# Private data: never commit
+phase0/data/
+phase0/.venv/
+phase0/__pycache__/
+# Model files (check licenses before committing any)
+public/models/*.onnx
